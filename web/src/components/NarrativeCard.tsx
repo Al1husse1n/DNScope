@@ -21,7 +21,7 @@ export const NarrativeCard: React.FC<NarrativeCardProps> = ({ narrative }) => {
           <Bot className="w-3.5 h-3.5 text-accent" />
           <span>Threat explanation</span>
         </div>
-        <span className="text-subtle-foreground">Narrated by Gemini</span>
+        <span className="text-subtle-foreground">Narrated by AI</span>
       </div>
       <div className="p-4 rounded-[calc(0.75rem-1px)] bg-card border-t border-border">
         <p className="text-sm leading-relaxed text-foreground font-sans whitespace-pre-wrap">
